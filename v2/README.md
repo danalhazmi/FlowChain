@@ -2,7 +2,7 @@
 
 Industrial Operations & Supply Chain Intelligence
 
-A redesigned portfolio application using the **Petroleum & Copper — Industrial Control Room** identity. The interface features horizontal module navigation, Barlow Condensed / IBM Plex Sans / DM Mono typography, an interactive industrial-site performance ledger, a maintenance workboard, stock-level visualizations and request-review workflows. The fonts are served locally with their open-font licenses. This is a development preview; the existing repository's original site, dataset and Power BI report remain unchanged.
+A redesigned portfolio application using the **Petroleum & Copper — Industrial Control Room** identity. The interface features horizontal module navigation, Barlow Condensed / IBM Plex Sans / DM Mono typography, an interactive industrial-site performance ledger, a maintenance workboard, stock-level visualizations and request-review workflows. The fonts are served locally with their open-font licenses. The original dataset and Power BI report remain unchanged.
 
 ## Run locally
 
@@ -34,7 +34,7 @@ All roles can view the aggregate historical overview. The local backend enforces
 
 ## Public demonstration mode
 
-Serve only `static/` with a static web host for a browser-only demonstration. On hosts without the API, the application uses in-memory sample records, permits demo role selection, and does not collect login credentials. Role checks in browser mode are illustrative, not access security. Reloading resets the browser workspace. The private repository remains private; public publishing is a separate decision.
+Serve only `static/` with a static web host for a browser-only demonstration. On hosts without the API, the application uses in-memory sample records, permits demo role selection, and does not collect login credentials. Role checks in browser mode are illustrative, not access security. Reloading resets the browser workspace. The gh-pages branch contains the static public browser demonstration; local backend files are not served by that branch.
 
 ## Data and scope
 

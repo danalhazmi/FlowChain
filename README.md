@@ -1,231 +1,161 @@
-# FlowChain
+<h1 align="center">FLOWCHAIN</h1>
 
-### Industrial Operations & Supply Chain Intelligence Platform
+<p align="center">
+  <strong>Industrial Operations & Supply Chain Intelligence</strong>
+</p>
 
-🌐 **Live Demo:** [https://danalhazmi.github.io/FlowChain-Industrial-Operations-Supply-Chain-Intelligence/](https://danalhazmi.github.io/FlowChain-Industrial-Operations-Supply-Chain-Intelligence/)
+<p align="center">
+  An interactive operational platform connecting asset performance, maintenance, suppliers, inventory, workflow management, access governance, and historical analytics.
+</p>
 
-> **Connect the operation. Understand the data. Enable the decision.**
+<p align="center">
+  <a href="https://danalhazmi.github.io/FlowChain-Industrial-Operations-Supply-Chain-Intelligence/"><strong>VIEW INTERACTIVE PLATFORM →</strong></a>
+</p>
 
-FlowChain is a connected **Industrial Operations & Supply Chain Intelligence platform** designed to demonstrate how operational data, workflows, access governance, and analytics can work together within a single ecosystem.
+<p align="center">
+  <strong>6</strong> Industrial Sites &nbsp;&nbsp;·&nbsp;&nbsp;
+  <strong>68</strong> Distinct Assets &nbsp;&nbsp;·&nbsp;&nbsp;
+  <strong>120</strong> Historical Observations &nbsp;&nbsp;·&nbsp;&nbsp;
+  <strong>5</strong> Operating Roles
+</p>
 
-Instead of treating assets, suppliers, requests, users, permissions, and analytics as isolated components, FlowChain connects them into a unified operational concept that supports **operational visibility, workflow management, access governance, and data-driven decision-making**.
-
----
-
-## 🚀 Project Overview
-
-In industrial environments, operational information is distributed across multiple areas such as:
-
-- Assets
-- Suppliers
-- Maintenance
-- Operational Requests
-- Telemetry
-- User Identity
-- Access Permissions
-- Performance Data
-- Analytics
-
-When these elements operate separately, understanding the complete operational picture becomes more difficult.
-
-**FlowChain addresses this concept by connecting these layers into one system.**
-
-The platform follows the movement of information through:
-
-**User → Access → Operations → Workflow → Data → Analytics → Decision**
-
-The project was designed as a **Connected Operational System**, rather than a traditional website consisting of independent pages.
+<br>
 
 ---
 
-## 🎯 Project Vision
+## 01 | THE CHALLENGE
 
-FlowChain was built around one core question:
+Industrial operations generate information across equipment, maintenance, procurement, inventory, and performance reporting. When these areas are managed separately, teams may struggle to understand operational conditions, coordinate work, and make informed decisions.
 
-> **What if the problem is not a lack of data, but the fact that data, operations, and decisions are disconnected?**
+FlowChain demonstrates a connected operating environment designed around three questions:
 
-The goal was to create an operational concept that demonstrates how different organizational processes can interact within the same ecosystem.
+1. How can teams examine asset conditions and site performance in one workspace?
+2. How can maintenance, procurement, and operational requests move through defined workflows?
+3. How can access permissions and historical analytics support accountable decision-making?
 
-FlowChain connects:
-
-- Users
-- Access Governance
-- Assets
-- Suppliers
-- Operational Requests
-- Workflows
-- Operational Data
-- Analytics
-- Decision Intelligence
-
-This creates a connected flow from the point where a user enters the system to the point where operational data is transformed into actionable insights.
+<br>
 
 ---
 
-## ✨ Key Features
+## 02 | SYSTEM SCOPE
 
-| FeatureDescription           |                                                                                                             |
-| ---------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| 🔐 Access Governance         | Every new account goes through an Access Request → Pending → Approve/Reject workflow before gaining access. |
-| 🧭 Role-Based Access Control | Standard Users and Administrators get different views and permissions across the platform.                  |
-| ⚙️ Asset Intelligence        | Real-time monitoring of industrial assets, telemetry, alerts, and maintenance schedules.                    |
-| 🤝 Supplier Intelligence     | Tracks supplier performance, lead time, contract status, and risk level.                                    |
-| 📋 Operational Workflow      | Structured request lifecycle: Submitted → In Review → Approved → Completed.                                 |
-| 📊 Live Power BI Analytics   | Executive dashboard connected to a live Power BI report with KPIs, trends, and performance insights.        |
+| Module | Capability |
+|---|---|
+| **Control Room** | Historical operational indicators, site comparisons, and workspace navigation |
+| **Equipment Register** | Asset observations, condition categories, and equipment records |
+| **Maintenance Workboard** | Create work orders and manage status transitions |
+| **Supplier Network** | Supplier qualification, delivery indicators, and record management |
+| **Stockroom** | Review spare parts, reorder thresholds, and authorized adjustments |
+| **Operational Requests** | Submit, review, approve, reject, and complete requests |
+| **Performance Analytics** | Historical asset observations, efficiency, cost, risk, and downtime |
+| **Access Management** | Review sample access requests and assign roles |
+| **Audit Journal** | Review recorded workspace events |
 
----
-
-## 🧩 System Architecture
-
-FlowChain is structured around three connected layers:
-
-### 1. Operational Layer
-
-The Operational Layer focuses on operational visibility and workflow management.
-
-It includes:
-
-- Asset Intelligence
-- Monitored Assets
-- Live Telemetry
-- Maintenance Tracking
-- Supplier Management
-- Supplier Performance
-- Operational Requests
-- Operational Workflows
-
-This layer allows users to understand the current operational state and interact with operational processes.
+<br>
 
 ---
 
-### 2. Governance Layer
+## 03 | INTERACTIVE PLATFORM
 
-The Governance Layer controls **who can access the platform and what they are authorized to access**.
+The public browser demonstration is designed for hands-on exploration. No account, password, or personal information is required. Select an operating role, navigate the modules it can access, and try the available workflows.
 
-It includes:
+Suggested exploration:
 
-- Employee Identity Verification
-- Access Requests
-- Work / National ID Verification
-- Access Approval
-- Access Rejection
-- Role-Based Access Control (RBAC)
-- Session Management
-- Admin Control Center
-- User Access Management
+1. Open the control room and select an industrial site.
+2. Choose Maintenance Engineer and create or update a work order.
+3. Switch to Procurement Specialist to review supplier records and adjust inventory.
+4. Submit an operational request and review it as Operations Manager.
+5. Explore administrative account-review and audit functions using the System Administrator role.
+6. Switch to Executive Viewer for read-only analytics.
 
-The access model follows:
+The browser demonstration uses historical example observations and synthetic workflow records. Changes are confined to the current browser workspace and reset on reload. Browser role restrictions are illustrative, not a production security boundary.
 
-**Identity → Authentication → Authorization → Role → Access**
-
-![Admin Access Management](./screenshots/admin-access-management.png)
+<br>
 
 ---
 
-### 3. Analytics Layer
+## 04 | ACCESS MODEL
 
-The Analytics Layer transforms operational information into executive-level insights.
+| Role | Relevant permissions |
+|---|---|
+| **System Administrator** | All operational modules, access review, role assignment, and audit events |
+| **Operations Manager** | Operational oversight, maintenance workflows, asset condition, and request approvals |
+| **Maintenance Engineer** | Equipment and stock visibility, maintenance updates, and own operational requests |
+| **Procurement Specialist** | Supplier management, inventory adjustments, and own operational requests |
+| **Executive Viewer** | Read-only overview and historical performance analytics |
 
-It includes:
+For local execution, the Python service also supports account registration, approval, hashed passwords, session checks, server-enforced role permissions, SQLite persistence, and audit events. The hosted demonstration does not expose this local authentication service.
 
-- Power BI (Live Embedded Report)
-- Operational KPIs
-- Performance Trends
-- Supplier Performance
-- Request Analysis
-- Operational Insights
-- Decision Intelligence
-
-The purpose of this layer is to move beyond simply displaying data and instead use it to support operational understanding and decision-making.
-
-![Power BI Analytics](./screenshots/powerbi-analytics.png)
+<br>
 
 ---
 
-## 🔐 Access Governance & Permissions
+## 05 | DATA & ARCHITECTURE
 
-Access governance is a core part of FlowChain.
+The historical example dataset contains 120 asset observations across 68 distinct assets and six industrial sites, covering April–August 2026. Recorded metrics include downtime, efficiency, repair cost, risk, inventory observations, and loss. Operational workflows such as maintenance, supplier management, and request approval use synthetic records for demonstration.
 
-The platform does not treat authentication as simply entering a username and password.
+FlowChain supports two execution modes:
 
-When a new employee creates an account, an **Access Request** is created containing relevant employee information such as:
+| Mode | Implementation |
+|---|---|
+| **Public interactive demonstration** | HTML, CSS, JavaScript, in-memory records, and browser-based role simulation |
+| **Local application** | FastAPI, Python, SQLite, API-level role checks, and persistent workspace records |
 
-- Full Name
-- Corporate Email
-- Work / National ID
-- Request ID
-- Account Information
+The repository also retains the original Power BI report and data files, with a new Petroleum & Copper report theme provided in `v2/powerbi/`. The original PBIX report has not been modified.
 
-The request initially enters a **Pending** state.
+The application is a portfolio prototype, not a live industrial telemetry system. The local service is not intended for public production deployment without further security and operational review.
 
-The account does not receive platform access until the request has been reviewed and approved.
-
----
-
-## 🛡️ Role-Based Access Control
-
-FlowChain uses a **Role-Based Access Control (RBAC)** concept to control access to different areas of the platform.
-
-The user's account type determines the experience and permissions available to that user.
-
-The system distinguishes between authorized administrative users and standard users.
-
-### Standard Users
-
-Standard users can access the operational experience of the platform according to their assigned permissions.
-
-This includes areas such as:
-
-- Home
-- About
-- Operations
-- Asset Intelligence
-- Suppliers
-- Operational Requests
-- Support
-
-### Administrators
-
-Administrators have additional permissions for managing access and reviewing protected operational and analytical areas.
-
-Administrative capabilities include:
-
-- Reviewing Access Requests
-- Verifying Employee Information
-- Approving Access
-- Rejecting Access
-- Managing User Access
-- Access Governance
-- Admin Control Center
-- Protected Analytics
-
-This ensures that administrative functionality is not exposed as part of the standard user experience.
-
-![Admin Control Center](./screenshots/admin-control-center.png)
+<br>
 
 ---
 
-## 🔑 Access Request Lifecycle
-
-The access process follows a defined workflow:
+## 06 | PROJECT STRUCTURE
 
 ```text
-Account Registration
-        ↓
-Access Request Created
-        ↓
-      Pending
-        ↓
-Identity Verification
-        ↓
-    Admin Review
-        ↓
-   ┌───────────────┐
-   ↓               ↓
-Approve          Reject
-   ↓               ↓
-Access Granted   Access Denied
-   ↓
-Role Assigned (Standard User / Administrator)
-   ↓
-Platform Access Enabled
+FlowChain-Industrial-Operations-Supply-Chain-Intelligence/
+├── v2/
+│   ├── static/             # Interactive platform, styles, fonts, sample data
+│   ├── data/               # Historical operational observations
+│   ├── powerbi/            # Theme and redesign guidance
+│   ├── tests/              # Backend and browser-logic validation
+│   ├── server.py           # Local FastAPI application
+│   ├── generate_seed.py
+│   └── requirements.txt
+├── FlowChain_Dashboard.pbix
+├── FlowChain_Data.xlsx
+├── definition/             # Original Power BI report definitions
+├── StaticResources/
+└── README.md
+```
+
+The original website files are retained for project history. GitHub Pages serves the redesigned static application from the `gh-pages` branch.
+
+<br>
+
+---
+
+## 07 | INSTALLATION & EXECUTION
+
+The interactive browser workspace is accessible through GitHub Pages when published. For local server execution, see [installation and configuration](v2/README.md).
+
+```bash
+cd v2
+python -m venv .venv
+# Activate the virtual environment for your operating system.
+pip install -r requirements.txt
+python -m uvicorn server:app --host 127.0.0.1 --port 8000
+```
+
+Open `http://127.0.0.1:8000`. To exercise local account approval, configure the administrator environment variables as described in the local setup guide.
+
+<br>
+
+---
+
+<p align="center">
+  <strong>Designed & Developed by Dana Alhazmi</strong>
+</p>
+
+<p align="center">
+  Systems Analysis · Operational Workflows · Data Modeling · Access Governance · Visual Design
+</p>
