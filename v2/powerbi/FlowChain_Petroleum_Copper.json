@@ -1,0 +1,19 @@
+{
+  "name": "FlowChain | Petroleum & Copper",
+  "dataColors": ["#28574D", "#B78248", "#678A79", "#C6AA82", "#456B60", "#8C9D92", "#A04C3C", "#ABBDB4"],
+  "background": "#F4F3EF",
+  "foreground": "#20352F",
+  "tableAccent": "#28574D",
+  "good": "#32765E",
+  "neutral": "#B78248",
+  "bad": "#A04C3C",
+  "maximum": "#28574D",
+  "center": "#C6AA82",
+  "minimum": "#E7EAE1",
+  "textClasses": {
+    "callout": {"fontFace": "Segoe UI", "fontSize": 30, "color": "#20352F"},
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 13, "color": "#20352F"},
+    "header": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#28574D"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#506458"}
+  }
+}
