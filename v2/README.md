@@ -2,7 +2,7 @@
 
 Industrial Operations & Supply Chain Intelligence
 
-A redesigned portfolio application using the **Petroleum & Copper** design direction. This is a development preview; the existing repository's original site, dataset and Power BI report remain unchanged.
+A redesigned portfolio application using the **Petroleum & Copper — Industrial Control Room** identity. The interface features horizontal module navigation, Barlow Condensed / IBM Plex Sans / DM Mono typography, an interactive industrial-site performance ledger, a maintenance workboard, stock-level visualizations and request-review workflows. The fonts are served locally with their open-font licenses. This is a development preview; the existing repository's original site, dataset and Power BI report remain unchanged.
 
 ## Run locally
 
@@ -51,6 +51,7 @@ Serve only `static/` with a static web host for a browser-only demonstration. On
 ```sh
 python -m unittest discover -s tests -v
 node --check static/app.js
+node tests/test_frontend.js
 ```
 
 The local server is a portfolio prototype, not a hardened production service. Before internet-facing authenticated deployment, add verified accounts, password reset, HTTPS and secure cookie settings, secret management, backups, rate limits and resource quotas, deployment monitoring, a security review and appropriate isolation.
