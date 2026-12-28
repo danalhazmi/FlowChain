@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://danalhazmi.github.io/FlowChain-Industrial-Operations-Supply-Chain-Intelligence/"><strong>VIEW INTERACTIVE PLATFORM →</strong></a>
+  <a href="https://danalhazmi.github.io/FlowChain/"><strong>VIEW INTERACTIVE PLATFORM →</strong></a>
 </p>
 
 <p align="center">
@@ -234,7 +234,7 @@ The application is a portfolio prototype, not a live industrial telemetry system
 ## 06 | PROJECT STRUCTURE
 
 ```text
-FlowChain-Industrial-Operations-Supply-Chain-Intelligence/
+FlowChain/
 ├── assets/                 # Portfolio showcase, screenshots and architecture
 ├── v2/
 │   ├── static/             # Interactive platform, styles, fonts, sample data
