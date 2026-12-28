@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/flowchain-showcase.webp" alt="FlowChain — Industrial Operations & Supply Chain Intelligence" width="100%">
+</p>
+
 <h1 align="center">FLOWCHAIN</h1>
 
 <p align="center">
@@ -70,6 +74,79 @@ Suggested exploration:
 
 The browser demonstration uses historical example observations and synthetic workflow records. Changes are confined to the current browser workspace and reset on reload. Browser role restrictions are illustrative, not a production security boundary.
 
+### Landing Page
+
+The public entry point introduces the platform and its industrial operating context.
+
+<p align="center">
+  <img src="assets/01-landing-page.webp" alt="Landing Page" width="75%">
+</p>
+
+
+### Operations Control Room
+
+Historical efficiency, downtime, site performance, and the work queue. The view shown uses the Procurement Specialist role, so navigation reflects its permissions.
+
+<p align="center">
+  <img src="assets/02-operations-overview.webp" alt="Operations Control Room" width="75%">
+</p>
+
+
+### Equipment Register
+
+Review asset conditions, risk, efficiency, and equipment records.
+
+<p align="center">
+  <img src="assets/03-equipment-register.webp" alt="Equipment Register" width="75%">
+</p>
+
+
+### Maintenance Workboard
+
+Track work orders across opening, scheduling, execution, completion, and cancellation.
+
+<p align="center">
+  <img src="assets/04-maintenance-workboard.webp" alt="Maintenance Workboard" width="75%">
+</p>
+
+
+### Supplier Directory
+
+Monitor qualification status, delivery performance, lead times, and supplier risk.
+
+<p align="center">
+  <img src="assets/05-supplier-network.webp" alt="Supplier Directory" width="75%">
+</p>
+
+
+### Stockroom
+
+Compare available spare parts with reorder thresholds and make authorized adjustments.
+
+<p align="center">
+  <img src="assets/06-inventory.webp" alt="Stockroom" width="75%">
+</p>
+
+
+### Request Approvals
+
+Follow operational requests through their review and approval stages.
+
+<p align="center">
+  <img src="assets/07-operational-requests.webp" alt="Request Approvals" width="75%">
+</p>
+
+
+### Performance Intelligence
+
+Explore historical efficiency, risk, downtime, repair costs, and recorded losses.
+
+<p align="center">
+  <img src="assets/08-performance-analytics.webp" alt="Performance Intelligence" width="75%">
+</p>
+
+
+
 <br>
 
 ---
@@ -86,6 +163,43 @@ The browser demonstration uses historical example observations and synthetic wor
 
 For local execution, the Python service also supports account registration, approval, hashed passwords, session checks, server-enforced role permissions, SQLite persistence, and audit events. The hosted demonstration does not expose this local authentication service.
 
+### Operating Role Selection
+
+Visitors can select one of five demonstration roles without credentials.
+
+<p align="center">
+  <img src="assets/11-role-selection.webp" alt="Operating Role Selection" width="75%">
+</p>
+
+
+### Access Directory
+
+Review sample user accounts, assigned roles, and approval status.
+
+<p align="center">
+  <img src="assets/09-access-management.webp" alt="Access Directory" width="75%">
+</p>
+
+
+### Account Access Review
+
+Administrators can select an assigned role and record a decision for a pending sample access request.
+
+<p align="center">
+  <img src="assets/12-access-review.webp" alt="Account Access Review" width="75%">
+</p>
+
+
+### Audit Journal
+
+Inspect recorded workspace events; this example shows two role-selection events.
+
+<p align="center">
+  <img src="assets/10-audit-trail.webp" alt="Audit Journal" width="75%">
+</p>
+
+
+
 <br>
 
 ---
@@ -93,6 +207,14 @@ For local execution, the Python service also supports account registration, appr
 ## 05 | DATA & ARCHITECTURE
 
 The historical example dataset contains 120 asset observations across 68 distinct assets and six industrial sites, covering April–August 2026. Recorded metrics include downtime, efficiency, repair cost, risk, inventory observations, and loss. Operational workflows such as maintenance, supplier management, and request approval use synthetic records for demonstration.
+
+### System Architecture
+
+Historical source data is prepared into shared example records, supporting both the browser demonstration and the local Python application.
+
+<p align="center">
+  <img src="assets/flowchain-system-architecture.png" alt="FlowChain system architecture and execution modes" width="80%">
+</p>
 
 FlowChain supports two execution modes:
 
@@ -113,6 +235,7 @@ The application is a portfolio prototype, not a live industrial telemetry system
 
 ```text
 FlowChain-Industrial-Operations-Supply-Chain-Intelligence/
+├── assets/                 # Portfolio showcase, screenshots and architecture
 ├── v2/
 │   ├── static/             # Interactive platform, styles, fonts, sample data
 │   ├── data/               # Historical operational observations
